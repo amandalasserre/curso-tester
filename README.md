@@ -6,14 +6,14 @@ O objetivo é registrar minha evolução e criar um portfólio de aprendizado em
 ---
 
 ## 🗂 Estrutura
-- `modulo-lógica e POO/` → primeiros exercícios em Java e lógica de poo
+- `modulo-lógica-e-POO` → primeiros exercícios em Java e lógica de poo
 
 ---
 
 ## 🚀 Projetos Principais
 Alguns projetos ganharam repositórios próprios para facilitar o acesso:
 
-- [Carrinho de Compras]([(https://github.com/amandalasserre/ada-projeto-carrinho.git)])  
+- [Carrinho de Compras]([(https://github.com/amandalasserre/ada-projeto-carrinho.git])  
 
 ---
 
